@@ -1,0 +1,1 @@
+The B2STableSettings.xml file is used to save settings for the **B2S Server**. Both global settings and settings only meant for a single table are stored here.
