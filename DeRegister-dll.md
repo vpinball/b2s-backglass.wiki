@@ -9,7 +9,7 @@ Locate the B2SBackglassServer.dll. (Edit/Find search for "B2S")
 select B2SBackglassServer.dll (Attention: select ONLY this dll!)
 With right mouse click select unregister selected Files in the context menu
 
-![regdllview](images/DLLView.jpg)
+![regdllview](images/DLLView.png)
 
 Run the [B2SBackglassServerRegisterApp](B2SBackglassServerRegisterApp) to install/register your installation 
 
