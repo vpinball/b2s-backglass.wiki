@@ -17,5 +17,4 @@
 * [RightMouseClick Context Menu](RightMouseClick-Context-Menu)
   * [ScreenResTemplates folder](RightMouseClick-Context-Menu#screenrestemplates-folder)
 * [DeRegister dll](DeRegister-dll)
-* [Help!](First-Help!)
-* [Release Changelog](https://github.com/vpinball/b2s-backglass/blob/master/Changelog.txt)
+* [Release Changelog](https://github.com/vpinball/b2s-backglass/blob/master/Changelog.txt) (from repo)

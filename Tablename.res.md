@@ -23,7 +23,7 @@ Backglass: [Blood Machines (VPW 2022) b2s with full dmd](https://vpuniverse.com/
 
 [Dual screen examples](Dual-Screen-examples)
 
-[Three screen examples](Three-Screen-examples) We need an example
+[Three screen examples](Three-Screen-examples) **We need example Screenres file examples!**
 
 ## Workflow
 
