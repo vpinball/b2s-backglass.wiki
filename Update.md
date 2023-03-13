@@ -1,6 +1,8 @@
 ## Updaters: 
 Whatever you do on your Installation, - be sure to make a backup first. No backup - No pity!
 
+**PinUP Popper BALLER Installer** users **please wait!, we are still working on a smooth upgrade**
+
 ## Things to backup:
 Its always a good Idea to backup the folder, where your **B2S Server" is installed. Backup all Files, belonging to the Server:
 Everything starting with B2S, B2SBackglassServer.dll, B2SBackglassServerEXE.exe, B2SServerPluginInterface.dll,  ... 
