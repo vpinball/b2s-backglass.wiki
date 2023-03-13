@@ -13,6 +13,7 @@ You will find the **B2S Server** as well as tables and backglasses in the two ma
 
 <img src="https://www.vpforums.org/favicon.ico" width="32" height="32" />  [VPForums.org](https://www.vpforums.org/index.php?app=downloads&showfile=12553)
 
+Please **do not forget to like and review**..., what is important for content creators (tables, backglasses, DMD colorization?) **is as important for us** writing the tool-set
 
 There are also plugins for the B2SBackglassServer that are used to create an even more immersive experience. The two most popular plugins are
 
