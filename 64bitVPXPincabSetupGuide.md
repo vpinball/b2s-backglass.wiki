@@ -94,9 +94,7 @@ Now let’s update and install B2SServer:
 - Delete the  ScreenRes.txt file from your \Visual Pinball\Tables folder. 
 - Go back into the \Visual Pinball folder and copy & paste the \Plugins subfolder and paste a copy into the following folders:
   - \B2SBackglassServer-x86\Plugins
-  - \B2SBackglassServer-x86\Plugins64
   - \B2SBackglassServer-x64\Plugins
-  - \B2SBackglassServer-x64\Plugins64
 - Delete the  \Plugins folder from your \Visual Pinball\Tables folder. 
 - Now you can delete all the following files from your \Visual Pinball\Tables folder (but don’t delete the xml file)
 
