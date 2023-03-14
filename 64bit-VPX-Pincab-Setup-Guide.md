@@ -156,4 +156,18 @@ To get DOF working in the 64bit environment, you will have to download the x64 b
 
 
 
+**Step 7: PinUp Popper Game Management**
 
+Now that you have upgraded everything, let’s determine how to use this on the front end. At this time, most tables work really well in 64 bit, but some ROM based PUP packs may not work properly. As such, you may determine that you want to default to 32 bit, and then run other tables in 64-bit mode. There are a few ways to accomplish this:
+
+32-bit Default Popper method (Recommended for PUP use at this time)
+
+- Change the file name of VPinballX-x86.exe to vpinballX.exe (This will allow Popper to ALWAYS open a game by default in 32-bit mode).
+- Open the PinUpMenuSetup.exe located in \vPinball\PinUPSystem\ and select “Games Manager”.
+  ![PopperSelectGameManager](images/PopperSelectGameManager.png))
+- In the Game Manager window, select the “Lookups” tab at the top
+  ![PopperGameManagerLookupsTab](images/PopperGameManagerLookupsTab.png)
+- Add the name of your .exe file for alt launching tables, in this case I used VPinballX-x64.exe.
+  ![PopperGameManagerLookupsTabAddLauncher](images/PopperGameManagerLookupsTabAddLauncher.png)
+- Go back to your game list, and locate the table you want to run using 64-bit, pull down from the “Alternate Launcher” selection and choose the alt launcher you just added, make sure you click save and then close setup. This table will now load using the alt method you  have selected, you can set any table to launch this way.
+  ![PopperGameManagerSelectLauncher](images/PopperGameManagerSelectLauncher.png)
