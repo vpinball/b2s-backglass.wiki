@@ -25,3 +25,6 @@ When you copied over your files, your Server will run, but it is a good Idea to 
 With Version 2.0.0 there is a new feature using a [right mouse-click context menu](RightMouseClick-Context-Menu) to edit your tablename.res and/or to copy your Screenres template to your table.
 To get this Features, it is also registered using the [B2SBackglassServerRegisterApp.exe](B2SBackglassServerRegisterApp). (See description) Maybe on some systems this should be done with admin-rights.
 
+## 64bit VPX Pincab Setup Guide
+
+[64bit VPX Pincab Setup Guide](64bit-VPX-Pincab-Setup-Guide)
