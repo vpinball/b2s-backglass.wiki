@@ -71,7 +71,7 @@ The newest version of Freezy now has better support for 64bit VPinMAME and shoul
   - dmdext-v2.0.0-x86.zip
 - Follow the instructions here <https://www.nailbuster.com/wikipinup/doku.php?id=upgrade_freezy> 
   - Basically you will want to copy these files from the x86 zip into your VPinMAME folder
-    ![](Aspose.Words.f8db5527-0d2c-4cf2-9d58-f810e0018f79.001.png)
+    ![FreezyDMDextfiles](images/FreezyDMDextfiles.png)
   - And copy the the DMDDevice64.dll file from the x64 bit zip into the VPinMame folder
   - After this has been completed complete the instructions after the  **INSTALLATION NOTES AND CHANGES:** section on this page <https://www.nailbuster.com/wikipinup/doku.php?id=upgrade_freezy>
 
@@ -113,7 +113,7 @@ Now let’s update and install B2SServer:
 - Go back into the \Visual Pinball\Tables folder and copy & paste the contents of the \Plugins subfolder into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins
 - Delete the  \Plugins folder from your \Visual Pinball\Tables folder. 
 - Now you can delete all the following files from your \Visual Pinball\Tables folder (but don’t delete the xml file)
-  ![](Aspose.Words.f8db5527-0d2c-4cf2-9d58-f810e0018f79.002.png)
+  ![B2SFilesToKeep](images/B2SFilesToKeep.png)
 
 
 **Step 6: Install DirectOutput Framework**
