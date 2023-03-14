@@ -97,23 +97,23 @@ FlexDMD has received quite a lot of fixes and improvements during the last 2 yea
 Now let’s update and install B2SServer:
 
 - <https://github.com/vpinball/b2s-backglass/releases/tag/v2.0.0>
-- Download the following from the **Assets** section. Note, you do not need the x64 file… the x86 will work for everything.
+- Download the following from the **Assets** section. Note, you do not need the x64 file… **the x86 will work for everything.**
   - B2SBackglassServer-2.0.0-Release-win-x86.zip
 - Create a new folder \Visual Pinball\VPinMAME\B2SBackglassServer 
 - Extract the files into this new folder
-- Go into the new folder and run B2SBackglassServerRegisterApp.exe 
+- Go into the new folder and run [B2SBackglassServerRegisterApp.exe](B2SBackglassServerRegisterApp)
   - When it asks if you you really want to re-register, say yes
   - Also allow it to register the new context menu stuff
-- Now go into your \Visual Pinball\Tables folder and copy the ScreenRes.txt file. Paste it into the new  \Visual Pinball\VPinMAME\B2SBackglassServer folder (replace the existing file). 
-- Delete the  ScreenRes.txt file from your \Visual Pinball\Tables folder. 
+- Now go into your \Visual Pinball\Tables folder and copy the [ScreenRes.txt](Screenres.txt) file. Paste it into the new  \Visual Pinball\VPinMAME\B2SBackglassServer folder (replace the existing file). 
+- Delete the [ScreenRes.txt](Screenres.txt) file from your \Visual Pinball\Tables folder. 
 - Create the following new folders:
   - \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins
   - \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins64
-- Go back into the \Visual Pinball\Tables folder and copy & paste the contents of the \Plugins subfolder into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins
+- Go back into the \Visual Pinball\Tables folder and copy & paste the contents of the \Plugins sub folder into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins
 - Delete the  \Plugins folder from your \Visual Pinball\Tables folder. 
 - Now you can delete all the following files from your \Visual Pinball\Tables folder (but don’t delete the xml file)
-  ![B2SFilesToKeep](images/B2SFilesToKeep.png)
 
+  ![B2SFilesToKeep](images/B2SFilesToKeep.png)
 
 **Step 6: Install DirectOutput Framework**
 
