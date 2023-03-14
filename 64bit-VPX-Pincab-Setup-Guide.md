@@ -140,10 +140,10 @@ To get DOF working in the 64bit environment, you will have to download the x64 b
   - Unzip the files and unblock the executables. Place the contents in a new folder. For example, \DirectOutput-x64
   - Then go into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins and copy the DirectOutputs shortcut. Paste it into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins64
   - Inside  \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins64 right click on the DirectOutput shortcut and open the Properties window. Update the **Target** path to point to the new folder (\DirectOutput-x64 )
-  - Run VPX in 64bit and open a table that has an associated backglass file. 
+  - Run **VPX in 64bit** and open a table that has an associated backglass file. 
   - Right click on the backglass once it is opened and make sure the **Activate Plugins** checkbox is checked. 
   - Click **Save settings** and exit VPX.
-  - Reopen VPX, and rerun the table. 
+  - Reopen **VPX in 32bit**, and rerun the table. 
   - Right click on backglass to ensure the **Plugin settings** button is not grayed out. Click on it.
   - A new dialog box should open showing the DirectOutput plugin is Active and there are no Exceptions shown.
 - Once you have reached this point successfully, it is time to copy over your DOF config files
