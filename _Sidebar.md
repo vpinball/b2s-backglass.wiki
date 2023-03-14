@@ -3,6 +3,7 @@
 * [Read this first](Read-this-first!!!)
 * [Installation](Fresh-Installation)
 * [Update](Update)
+  * [64bit VPX Pincab Setup Guide](64bit-VPX-Pincab-Setup-Guide)
 * [Settings](Settings)
   * [Additional Registry settings](Settings#additional-registry-settings)
 * [screenres.txt](Screenres.txt)
