@@ -10,7 +10,7 @@ This guide assumes you:
 
 Note 1, currently PupPlayer only works within a 64bit environment if there is no ROM being used.
 
-Note 2, if you plan to update DOF to work in 64bit, make sure it is properly working in 32bit first.
+Note 2, if you plan to update DOF to work in 64bit, make sure it is properly working in 32-bit first.
 
 Note 3, if you are nervous about messing something up, please back up your visual pinball folders before you start.
 
