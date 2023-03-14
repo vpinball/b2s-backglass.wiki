@@ -1,4 +1,3 @@
-# 64bit VPX Pincab Setup Guide
 
 13 March 2023
 
