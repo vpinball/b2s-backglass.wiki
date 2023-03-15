@@ -107,7 +107,7 @@ Now let’s update and install B2SServer:
 - Download the following from the **Assets** section. Note, you do not need the x64 file… **the x86 will work for everything.**
   - B2SBackglassServer-2.0.0-Release-win-x86.zip
 - Create a new folder \Visual Pinball\VPinMAME\B2SBackglassServer
-  * NOTE: you can put the new folder wherever you want. This location is just a suggestion.  
+  * **NOTE: you can put the new folder wherever you want.** This location is just a suggestion.  
 - Extract the files into this new folder
 - Go into the new folder and run [B2SBackglassServerRegisterApp.exe](B2SBackglassServerRegisterApp)
   - When it asks if you you really want to re-register, say yes
