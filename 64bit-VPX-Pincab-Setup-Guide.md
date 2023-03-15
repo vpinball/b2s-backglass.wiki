@@ -1,6 +1,13 @@
 
 14 March 2023
 
+### Video
+
+Smaug from Game Club Central has now released the video based on this tutorial here:
+
+https://youtu.be/zc_6cr4Fo8k
+
+### Tutorial
 
 This guide assumes you:
 
