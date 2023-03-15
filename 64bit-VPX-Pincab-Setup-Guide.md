@@ -5,7 +5,7 @@
 
 Smaug from Game Club Central has now released the video based on this tutorial here:
 
-https://youtu.be/zc_6cr4Fo8k
+[![Upgrading to 64-Bit Virtual Pinball](https://i.ytimg.com/vi/zc_6cr4Fo8k/sddefault.jpg)](https://www.youtube.com/watch?v=zc_6cr4Fo8k "Upgrading to 64-Bit Virtual Pinball")
 
 ### Tutorial
 
