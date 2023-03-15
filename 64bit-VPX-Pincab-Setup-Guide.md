@@ -106,7 +106,8 @@ Now let’s update and install B2SServer:
 - <https://github.com/vpinball/b2s-backglass/releases/tag/v2.0.0>
 - Download the following from the **Assets** section. Note, you do not need the x64 file… **the x86 will work for everything.**
   - B2SBackglassServer-2.0.0-Release-win-x86.zip
-- Create a new folder \Visual Pinball\VPinMAME\B2SBackglassServer 
+- Create a new folder \Visual Pinball\VPinMAME\B2SBackglassServer
+  * NOTE: you can put the new folder wherever you want. This location is just a suggestion.  
 - Extract the files into this new folder
 - Go into the new folder and run [B2SBackglassServerRegisterApp.exe](B2SBackglassServerRegisterApp)
   - When it asks if you you really want to re-register, say yes
@@ -129,6 +130,8 @@ Before setting up DOF to work in the 64bit environment, it should be working pro
 - <http://mjrnet.org/pinscape/dll-updates.html>
 - It’s a good idea to rename the DirectOutput folder to indicate it is for x86.For example, \DirectOutput-x86
 - Then go into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins and right click on the DirectOutput shortcut and open the Properties window. Update the **Target** path to point to the newly named folder  (\DirectOutput-x86 )
+  * It is not necessary to change this pathname if you don’t want to
+  **NOTE:** if you change the DirectOutput pathname, you will need to update associated paths in your DOFLinx files.
 - Check that DOF still works within 32bit:
   - Run VPX in 32bit and open a table that has an associated backglass file. 
   - Right click on the backglass once it is opened and make sure the **Activate Plugins** checkbox is checked. 
