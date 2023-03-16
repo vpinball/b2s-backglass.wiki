@@ -202,7 +202,7 @@ When you activate the Background frame, **B2SScreenResIdentifier** defaults to u
 <br /> 
 <br /> 
 
-## Backglass Display Devicename
+### Backglass Display Devicename
 
 <img align="left" src="images/B2S_ScreenResIdentifierDMD.png"/>
 
