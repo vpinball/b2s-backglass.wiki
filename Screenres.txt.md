@@ -200,6 +200,7 @@ instead there is a button called "**<-> Background**" on the Backglass window, w
 When you activate the Background frame, **B2SScreenResIdentifier** defaults to use V2 file format, in case you do not want the new format, you will have to handle the value switch "manually" or by using the "**<-> Background**" button and then save the file.
 
 <br /> 
+<br /> 
 
 ## Backglass Display Devicename
 
