@@ -47,8 +47,9 @@ Example ScreenRes file:
 # C:\path\Frame = The path to the location where you have the background image or black if none selected.
 #C:\path\my_bezel_for_EM_or_grill_for_dual_screen.png
 ```
+### Background (so called small button)
 
-As you see in the comments, the format has become a little complicated, 
+As you see in the comments above, the format has become a little complicated, 
 depending on if you have Background/small button active in the settings, the lines in the file have different meaning:
 
 <table>
@@ -197,3 +198,6 @@ The B2SScreenResIdentifier does **not automatically** switch the values dependin
 instead there is a button called "**<-> Background**" on the Backglass window, which switches the values (and moves the windows). 
 
 When you activate the Background frame, **B2SScreenResIdentifier** defaults to use V2 file format, in case you do not want the new format, you will have to handle the value switch "manually" or by using the "**<-> Background**" button and then save the file.
+
+
+### Backglass Display Devicename
