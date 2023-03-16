@@ -200,6 +200,9 @@ instead there is a button called "**<-> Background**" on the Backglass window, w
 When you activate the Background frame, **B2SScreenResIdentifier** defaults to use V2 file format, in case you do not want the new format, you will have to handle the value switch "manually" or by using the "**<-> Background**" button and then save the file.
 
 
+
+
+
 ### Backglass Display Devicename
 
 The backglass device name row in the ScreenRes file, can contain a number which is the **Devicename screen number** as in \\.\DISPLAY## (## being your screen number). All the forms in [B2SScreenResIdentifier.exe](B2SScreenResIdentifier) show the current Devicename as "Current screen":
