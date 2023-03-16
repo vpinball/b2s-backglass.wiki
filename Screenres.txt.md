@@ -214,3 +214,9 @@ Each of the forms in [B2S_ScreenResIdentifier.exe](B2S_ScreenResIdentifier) show
 In the same field you can choose to use `@####` (#### is the X position from the top left corner) or even `=#` where # is the screen index position counted from left to right. So for anyone following the introduction page [Read-this-first!!!](Read-this-first!!!#2-3-screen-users), setting the value to "=2" should mean the second screen from the left. 
 
 This should be stable no matter what Windows decides to do with the device name at the next reboot. It should be pretty stable even if you change your playfield to a higher resolution...
+
+What if you can change ALL your screenres files in one go? Well you can... 
+
+![Notepad++ChangingAllScreenResAtOnce](images/Notepad++ChangingAllScreenResAtOnce.png)
+
+Using [Notepad++](https://notepad-plus-plus.org/downloads/) and again a little <a href="https://en.wikipedia.org/wiki/Regular_expression" target="_blank">regular expressions</a> magic. It is possible to replace all single "2" on a line to "=2" in all *.res files in a folder path.
