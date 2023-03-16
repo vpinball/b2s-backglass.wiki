@@ -79,14 +79,14 @@ depending on if you have Background/small button active in the settings, the lin
 			<td>1920 (*)</td>
 			<td>1920</td>
 			<td>Background width</td>
-			<td>1920</td>
+			<td>**1920**</td>
 		</tr>
 		<tr>
 			<td>Backglass height</td>
 			<td>880 (*)</td>
 			<td>880</td>
 			<td>Background height</td>
-			<td>200</td>
+			<td>**200**</td>
 		</tr>
 		<tr>
 			<td>Backglass Display Devicename</td>
