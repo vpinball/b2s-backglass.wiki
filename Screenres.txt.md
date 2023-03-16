@@ -47,7 +47,7 @@ Example ScreenRes file:
 # C:\path\Frame = The path to the location where you have the background image or black if none selected.
 #C:\path\my_bezel_for_EM_or_grill_for_dual_screen.png
 ```
-### Background (so called small button)
+## Background (so called small button)
 
 As you see in the comments above, the format has become a little complicated, 
 depending on if you have Background/small button active in the settings, the lines in the file have different meaning:
@@ -203,7 +203,7 @@ When you activate the Background frame, **B2SScreenResIdentifier** defaults to u
 
 
 
-### Backglass Display Devicename
+## Backglass Display Devicename
 
 The backglass device name row in the ScreenRes file, can contain a number which is the **Devicename screen number** as in \\.\DISPLAY## (## being your screen number). All the forms in [B2SScreenResIdentifier.exe](B2SScreenResIdentifier) show the current Devicename as "Current screen":
 
