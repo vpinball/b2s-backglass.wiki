@@ -205,10 +205,12 @@ When you activate the Background frame, **B2SScreenResIdentifier** defaults to u
 
 ### Backglass Display Devicename
 
-The backglass _device name_ row in the ScreenRes file, can contain a number which is the **Devicename screen number** as in `\\.\DISPLAY##` (## being your screen number). To find out the Device name you can start [B2SScreenResIdentifier.exe](B2SScreenResIdentifier) and have a look:
+The backglass _device name_ line in the ScreenRes file can contain a number which is the **Devicename screen number** as in `\\.\DISPLAY##` (## is your screen number). To find out the device name you can run [B2SScreenResIdentifier.exe](B2SScreenResIdentifier) and have a look:
 
 ![B2S_ScreenResIdentifierDMD](images/B2S_ScreenResIdentifierDMD.png)
 
-Each of the forms in [B2SScreenResIdentifier.exe](B2SScreenResIdentifier) show the Devicename as "Current screen".
+Each of the forms in [B2S_ScreenResIdentifier.exe](B2S_ScreenResIdentifier) shows the device name as "Current screen".
 
-In this same field you can decide to use `@####` (#### being the X position from the far top left corner) or even `=#` (# being the screen index position from left to right) so for everyone who has followed [Read-this-first!!!](Read-this-first!!!#2-3-screen-users) setting the value to "=2" means the second screen from left. This should be stable NO matter what Windows decide to become the device name on next reboot. It should be rather stable even if you should switch your Playfield to a higher resolution...
+In the same field you can choose to use `@####` (#### is the X position from the top left corner) or even `=#` where # is the screen index position counted from left to right. So for anyone following the introduction page [Read-this-first!!!](Read-this-first!!!#2-3-screen-users), setting the value to "=2" should mean the second screen from the left. 
+
+This should be stable no matter what Windows decides to do with the device name at the next reboot. It should be pretty stable even if you change your playfield to a higher resolution...
