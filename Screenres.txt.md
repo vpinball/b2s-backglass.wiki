@@ -204,7 +204,8 @@ When you activate the Background frame, **B2SScreenResIdentifier** defaults to u
 
 ### Backglass Display Devicename
 
-<img align="left" src="images/B2S_ScreenResIdentifierDMD.png"/>
+The backglass _device name_ row in the ScreenRes file, can contain a number which is the **Devicename screen number** as in \\.\DISPLAY## (## being your screen number). All the forms in [B2SScreenResIdentifier.exe](B2SScreenResIdentifier) show the current Devicename as **"Current screen"**:
 
-The backglass device name row in the ScreenRes file, can contain a number which is the **Devicename screen number** as in \\.\DISPLAY## (## being your screen number). All the forms in [B2SScreenResIdentifier.exe](B2SScreenResIdentifier) show the current Devicename as "Current screen":
+![B2S_ScreenResIdentifierDMD](images/B2S_ScreenResIdentifierDMD.png)
+
 )x for the Playfield or screen on position (@x) or screen index (=x)
