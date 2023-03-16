@@ -52,26 +52,135 @@ As you see in the comments, the format has become a little complicated,
 depending on if you have Background/small button active in the settings, the lines in the file have different meaning:
 
 <table>
-  <th><td>Background off</td><td></td><td>Background on</td><td>from V2.0.0</td></th>
-  <tr><td>Playfield Screen width</td><td>2560</td><td></td><td>2560</td><td>2560</td></tr>
-  <tr><td>Playfield Screen height</td><td>1440</td><td></td><td>1440</td><td>1440</td></tr>
-  <tr><td>Backglass width</td><td>1920 (*)</td><td>Background width</td><td>1920</td><td>1920</td></tr>
-  <tr><td>Backglass height</td><td>880 (*)</td><td>Background height</td><td>200</td><td>880</td></tr>
-  <tr><td>Backglass Display Devicename</td><td>2</td><td></td><td>2</td><td>2</td></tr>
-  <tr><td>Backglass X position</td><td>0 (*)</td><td>Background X position</td><td>0</td><td>0</td></tr>
-  <tr><td>Backglass Y position</td><td>0 (*)</td><td>Background Y position</td><td>200</td><td>0</td></tr>
-  <tr><td>DMD width</td><td>0</td><td></td><td>0</td><td>0</td></tr>
-  <tr><td>DMD height</td><td>0</td><td></td><td>0</td><td>0</td></tr>
-  <tr><td>DMD X position</td><td>0</td><td></td><td>0</td><td>0</td></tr>
-  <tr><td>DMD Y position</td><td>0</td><td></td><td>0</td><td>0</td></tr>
-  <tr><td>Y-flip</td><td>0</td><td></td><td>0</td><td>0</td></tr>
-  <tr><td>Background not active</td><td>0</td><td>Backglass X position</td><td>0 (*)</td><td>0</td></tr>
-  <tr><td>Background not active</td><td>0</td><td>Backglass X position</td><td>0 (*)</td><td>200</td></tr>
-  <tr><td>Background not active</td><td>0</td><td>Backglass width</td><td>1920 (*)</td><td>1920</td></tr>
-  <tr><td>Background not active</td><td>0</td><td>Backglass height</td><td>880  (*)</td><td>200</td></tr>
-  <tr><td>Background not active</td><td></td><td>Background picture file path</td><td>C:\...</td><td>C:\...</td></tr>
+	<tbody>
+		<tr>
+			<th>&nbsp;</th>
+			<td>Background OFF</td>
+			<td>ON (V2.0.0)</td>
+			<td>Changed meaning &lt; 2.0.0</td>
+			<td>ON &lt; 2.0.0</td>
+		</tr>
+		<tr>
+			<td>Playfield Screen width</td>
+			<td>2560</td>
+			<td>2560</td>
+			<td>&nbsp;</td>
+			<td>2560</td>
+		</tr>
+		<tr>
+			<td>Playfield Screen height</td>
+			<td>1440</td>
+			<td>1440</td>
+			<td>&nbsp;</td>
+			<td>1440</td>
+		</tr>
+		<tr>
+			<td>Backglass width</td>
+			<td>1920 (*)</td>
+			<td>1920</td>
+			<td>Background width</td>
+			<td>1920</td>
+		</tr>
+		<tr>
+			<td>Backglass height</td>
+			<td>880 (*)</td>
+			<td>880</td>
+			<td>Background height</td>
+			<td>200</td>
+		</tr>
+		<tr>
+			<td>Backglass Display Devicename</td>
+			<td>2</td>
+			<td>2</td>
+			<td>&nbsp;</td>
+			<td>2</td>
+		</tr>
+		<tr>
+			<td>Backglass X position</td>
+			<td>0 (*)</td>
+			<td>0</td>
+			<td>Background X position</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>Backglass Y position</td>
+			<td>0 (*)</td>
+			<td>0</td>
+			<td>Background Y position</td>
+			<td>200</td>
+		</tr>
+		<tr>
+			<td>DMD width</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>DMD height</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>DMD X position</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>DMD Y position</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>Y-flip</td>
+			<td>0</td>
+			<td>0</td>
+			<td>&nbsp;</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>Background not active</td>
+			<td>0</td>
+			<td>0</td>
+			<td>Backglass X position</td>
+			<td>0 (*)</td>
+		</tr>
+		<tr>
+			<td>Background not active</td>
+			<td>0</td>
+			<td>200</td>
+			<td>Backglass X position</td>
+			<td>0 (*)</td>
+		</tr>
+		<tr>
+			<td>Background not active</td>
+			<td>0</td>
+			<td>1920</td>
+			<td>Backglass width</td>
+			<td>1920 (*)</td>
+		</tr>
+		<tr>
+			<td>Background not active</td>
+			<td>0</td>
+			<td>200</td>
+			<td>Backglass height</td>
+			<td>880 (*)</td>
+		</tr>
+		<tr>
+			<td>Background not active</td>
+			<td>&nbsp;</td>
+			<td>C:\...</td>
+			<td>Background picture file path</td>
+			<td>C:\...</td>
+		</tr>
+	</tbody>
 </table>
-
 
 the values marked (*) has **switched position** to work as intended WHEN the background (small) button is active in the settings.
 It took a while to grasp for me as well...
