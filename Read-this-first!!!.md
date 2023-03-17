@@ -33,3 +33,13 @@ All screens should be lined up horizontally left to right on y=0.
 Also make sure all screens has the scaling **set to 100%**
 
 If the order of the screens changes, screenres.txt and every tablename.res must be readjusted. Therefore, avoid changing the order of your screens.
+
+## Unblocking files
+
+It is highly recommended to use the free 7zip to deal with ALL *.zip files!!!
+
+This is because Windows will “block” many files that come from other locations. This results in some programs NOT working correctly and will give you endless headaches. 7zip will automatically “unblock” all files that you extract from a *.zip file.
+
+Download from:
+
+https://www.7-zip.org/
