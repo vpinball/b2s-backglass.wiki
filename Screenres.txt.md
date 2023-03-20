@@ -46,8 +46,6 @@ Example ScreenRes file:
 0
 # C:\path\Frame = The path to the location where you have the background image or black if none selected.
 #C:\path\my_bezel_for_EM_or_grill_for_dual_screen.png
-# By removing the # on next last line, B2SWindowPunch will be deactivated
-#B2SWindowPunch=off
 ```
 ## Background (so called small button)
 
