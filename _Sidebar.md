@@ -2,6 +2,7 @@
 * [Description](Description)
 * [Read this first](Read-this-first!!!)
 * [Installation](Fresh-Installation)
+  * [B2SBackglassServerRegisterApp](B2SBackglassServerRegisterApp)
 * [Update](Update)
   * [64bit VPX Pincab Setup Guide](64bit-VPX-Pincab-Setup-Guide)
 * [Settings](Settings)
