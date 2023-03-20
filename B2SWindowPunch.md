@@ -11,6 +11,17 @@ B2SDMDWindow showing a standard color DMD
 
 Moving the DMD shows the hole punched in
 
+### Deactivate B2SWindowPunch
+
+If you do not want to Punch anything for a certain table, you can amend one line to the tablename.res file, used for this one table:
+
+```
+# By removing the # on next last line, B2SWindowPunch will be deactivated
+#B2SWindowPunch=off 
+```
+
+In case you want to deactivate the B2SWindowPunch feature completely, currently you will have to rename B2SInit.cmd to something else, and it will not be called anymore.
+
 ### Video
 [![B2S Server 2.0: Backglasses, PupPacks and Holes](https://i.ytimg.com/vi/4qEOOPHleeo/sddefault.jpg)](https://www.youtube.com/watch?v=4qEOOPHleeo "B2S Server 2.0: Backglasses, PupPacks and Holes")
 
