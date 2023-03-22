@@ -122,12 +122,12 @@ Now let’s update and install B2SServer:
 - Go into the new folder and run [B2SBackglassServerRegisterApp.exe](B2SBackglassServerRegisterApp)
   - When it asks if you you really want to re-register, say yes
   - Also allow it to register the new context menu stuff
-- Now go into your \Visual Pinball\Tables folder and copy the [ScreenRes.txt](Screenres.txt) file. Paste it into the new  \Visual Pinball\VPinMAME\B2SBackglassServer folder (replace the existing file). 
+- Now go into your \Visual Pinball\Tables folder and copy the [ScreenRes.txt](Screenres.txt) file. Paste it into the new  \Visual Pinball\B2SServer folder (replace the existing file). 
 - Delete the [ScreenRes.txt](Screenres.txt) file from your \Visual Pinball\Tables folder. 
 - Create the following new folders:
-  - \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins
-  - \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins64
-- Go back into the \Visual Pinball\Tables folder and copy & paste the contents of the \Plugins sub folder into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins
+  - \Visual Pinball\B2SServer\Plugins
+  - \Visual Pinball\B2SServer\Plugins64
+- Go back into the \Visual Pinball\Tables folder and copy & paste the contents of the \Plugins sub folder into \Visual Pinball\B2SServer\Plugins
 - Delete the  \Plugins folder from your \Visual Pinball\Tables folder. 
 - Now you can delete all the following files from your \Visual Pinball\Tables folder (but don’t delete the xml file)
 
