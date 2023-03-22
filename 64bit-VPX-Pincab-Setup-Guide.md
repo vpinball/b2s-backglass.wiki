@@ -1,10 +1,11 @@
 
-21 March 2023
+22 March 2023
 
 **Update** A small number of users cannot register the new 2.0.0 Version. There is no known cure yet. (Apart from go back in version)
-Please start with [updating your .net framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework) and report back.
 
-**PinUP Popper BALLER Installer users please wait!, we are still working on a smooth upgrade**
+**PinUP Popper BALLER Installer users** please wait!, we are still working on a smooth upgrade. 
+As Nailbuster states, you brave souls who wants to try it out:
+As a first iteration this guide is updated to make a smoother upgrade: All marked 🪩**Installer** below
 
 ### Video
 
@@ -106,6 +107,8 @@ FlexDMD has received quite a lot of fixes and improvements during the last 2 yea
 
 **Step 5: Install the B2S Server**
 
+🪩**Installer** Please keep the B2S files in the Tables folder
+
 Now let’s update and install B2SServer:
 
 - <https://github.com/vpinball/b2s-backglass/releases/tag/v2.0.0>
@@ -129,6 +132,8 @@ Now let’s update and install B2SServer:
   ![B2SFilesToKeep](images/B2SFilesToKeep.png)
 
 **Step 6: Install DirectOutput Framework**
+
+🪩**Installer** Please keep the Folder name DirectOutput for the x86 files
 
 Before setting up DOF to work in the 64bit environment, it should be working properly in the 32bit (x86) environment. All the required info is located here:
 
