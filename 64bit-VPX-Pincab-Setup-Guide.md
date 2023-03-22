@@ -113,7 +113,7 @@ Now let’s update and install B2SServer:
 - <https://github.com/vpinball/b2s-backglass/releases/tag/v2.0.0>
 - Download the following from the **Assets** section. Note, you do not need the x64 file… **the x86 will work for everything.**
   - B2SBackglassServer-2.0.0-Release-win-x86.zip
-- Create a new folder \Visual Pinball\VPinMAME\B2SBackglassServer
+- Create a new folder \Visual Pinball\B2SServer
   * **NOTE: you can put the new folder wherever you want.** This location is just a suggestion.
 
      For 🪩**Installer Please keep the B2S files in the Tables folder**
