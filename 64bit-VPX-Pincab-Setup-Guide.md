@@ -135,13 +135,13 @@ Now let’s update and install B2SServer:
 
 **Step 6: Install DirectOutput Framework**
 
-🪩**Installer** Please keep the Folder name DirectOutput for the x86 files
+🪩**Installer** Please keep the Folder name **DirectOutput** for the x86 files
 
 Before setting up DOF to work in the 64bit environment, it should be working properly in the 32bit (x86) environment. All the required info is located here:
 
 - <http://mjrnet.org/pinscape/dll-updates.html>
 - It’s a good idea to rename the DirectOutput folder to indicate it is for x86.For example, \DirectOutput-x86
-- Then go into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins and right click on the DirectOutput shortcut and open the Properties window. Update the **Target** path to point to the newly named folder  (\DirectOutput-x86 )
+- Then go into \Visual Pinball\B2SServer\Plugins and right click on the DirectOutput shortcut and open the Properties window. Update the **Target** path to point to the newly named folder  (\DirectOutput-x86 )
   * It is not necessary to change this pathname if you don’t want to
   **NOTE:** if you change the DirectOutput pathname, you will need to update associated paths in your DOFLinx files.
 - Check that DOF still works within 32bit:
@@ -159,8 +159,8 @@ To get DOF working in the 64bit environment, you will have to download the x64 b
 - Then you can follow the Manual DOF Setup section described here: <http://mjrnet.org/pinscape/BuildGuideV2/BuildGuide.php?sid=DOF>
 - In a nutshell (and slightly modified for our purposes), that section asks you to:
   - Unzip the files and unblock the executables. Place the contents in a new folder. For example, \DirectOutput-x64
-  - Then go into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins and copy the DirectOutputs shortcut. Paste it into \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins64
-  - Inside  \Visual Pinball\VPinMAME\B2SBackglassServer\Plugins64 right click on the DirectOutput shortcut and open the Properties window. Update the **Target** path to point to the new folder (\DirectOutput-x64 )
+  - Then go into \Visual Pinball\B2SServer\Plugins and copy the DirectOutputs shortcut. Paste it into \Visual Pinball\B2SServer\Plugins64
+  - Inside  \Visual Pinball\B2SServer\Plugins64 right click on the DirectOutput shortcut and open the Properties window. Update the **Target** path to point to the new folder (\DirectOutput-x64 )
   - Run **VPX in 64bit** and open a table that has an associated backglass file. 
   - Right click on the backglass once it is opened and make sure the **Activate Plugins** checkbox is checked. 
   - Click **Save settings** and exit VPX.
