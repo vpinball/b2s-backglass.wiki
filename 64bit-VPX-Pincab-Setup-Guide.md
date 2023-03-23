@@ -1,8 +1,6 @@
 
 22 March 2023
 
-**Update** A small number of users cannot register the new 2.0.0 Version. There is no known cure yet. (Apart from go back in version)
-
 **PinUP Popper BALLER Installer users** please wait!, we are still working on a smooth upgrade. 
 
 As Nailbuster states, you brave souls who wants to try it out anyway:
