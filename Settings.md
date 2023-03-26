@@ -26,14 +26,15 @@ Turning off "Error message without backglass" is needed if a table uses Pinup Pl
 ![B2SBackglassServerSettingsPlugins](images/B2SBackglassServerSettingsPlugins.png)
 
 ### Buttons
-When the "**More...**" button is pressed this window is opened:
-![B2SBackglassServerSettingsMore](images/B2SBackglassServerSettingsMore.png)
 
 "**Edit Screenres...**" opens the [B2SScreenResIdentifier](B2SScreenResIdentifier) for this table. (V2.0.0)
 
 "**Save settings...**" ...
 
 "**Close...**"
+
+When the "**More...**" button is pressed this window is opened:
+![B2SBackglassServerSettingsMore](images/B2SBackglassServerSettingsMore.png)
 
 ## Additional registry settings
 
@@ -50,3 +51,7 @@ And in case you need a local version, you can put one manually next to your tabl
 ### B2SScreenResFileNameOverride
 
 If you set the registry key `HKEY_CURRENT_USER\Software\B2S\B2SScreenResFileNameOverride` to a filename different from ScreenRes.txt, this is the name used for the global ScreenRes file in **B2S Server** as in [B2SBackglassServerRegisterApp](B2SBackglassServerRegisterApp)
+
+### B2SWindowPunchActive (V2.0.1)
+
+This registry key controls if the [B2SInit.cmd](B2SWindowPunch.md) is called at all. From V2.0.1 all three registry settings can be set in Settings->More... see picture above.
