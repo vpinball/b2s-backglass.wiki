@@ -54,4 +54,4 @@ If you set the registry key `HKEY_CURRENT_USER\Software\B2S\B2SScreenResFileName
 
 ### B2SWindowPunchActive (V2.0.1)
 
-This registry key controls if the [B2SInit.cmd](B2SWindowPunch.md) is called at all. From V2.0.1 all three registry settings can be set in Settings->More... see picture above.
+This registry key controls if the [B2SInit.cmd](B2SWindowPunch) is called at all. From V2.0.1 all three registry settings can be set in Settings->More... see picture above.
