@@ -29,7 +29,10 @@ Always be sure, that your playfield screen is set to first Screen in Windows. An
 
 <img align="left" src="images/WindowsScreenSettingsScaling.png"/>
 
-All screens should be lined up horizontally left to right on y=0. 
+All screens should be lined up horizontally left to right on y=0. This can be checked on a command line:
+
+`powershell -Command "Add-Type -AssemblyName System.Windows.Forms; [System.Windows.Forms.Screen]::AllScreens"`
+
 Also make sure all screens has the scaling **set to 100%**
 
 If the order of the screens changes, screenres.txt and every tablename.res must be readjusted. Therefore, avoid changing the order of your screens.
