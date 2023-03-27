@@ -42,7 +42,7 @@ When the "**More...**" button is pressed this window is opened:
 
 The old way the **B2S Server** works is that it expects the B2STableSettings.xml in the same folder as the table file.
 
-With Version 2.0.0 if you set the registry key `HKEY_CURRENT_USER\Software\B2S\B2STableSettingsExtendedPath` to String "1"
+With Version 2.0.0 if you set the registry key `HKCU\Software\B2S\B2STableSettingsExtendedPath` to String "1"
 it will first check the folder of the table file and then the folder where the B2S Server is installed (Tables folder or where you put it).
 
 This way you only need ONE B2STableSettings.xml next to the B2S Server. 
@@ -50,8 +50,10 @@ And in case you need a local version, you can put one manually next to your tabl
 
 ### B2SScreenResFileNameOverride
 
-If you set the registry key `HKEY_CURRENT_USER\Software\B2S\B2SScreenResFileNameOverride` to a filename different from ScreenRes.txt, this is the name used for the global ScreenRes file in **B2S Server** as in [B2SBackglassServerRegisterApp](B2SBackglassServerRegisterApp)
+If you set the registry key `HKCU\Software\B2S\B2SScreenResFileNameOverride` to a filename different from ScreenRes.txt, this is the name used for the global ScreenRes file in **B2S Server** as in [B2SScreenResIdentifier](B2SScreenResIdentifier)
 
 ### B2SWindowPunchActive (V2.0.1)
 
-This registry key controls if the [B2SInit.cmd](B2SWindowPunch) is called at all. From V2.0.1 all three registry settings can be set in Settings->More... see picture above.
+This registry key `HKCU\Software\B2S\B2SWindowPunchActive` controls if the [B2SInit.cmd (B2SWindowPunch)](B2SWindowPunch) is called at all. 
+
+**From V2.0.1 all three registry settings can be set in Settings->More... see picture above.**
