@@ -1,5 +1,5 @@
 
-22 March 2023
+28 March 2023
 
 **PinUP Popper BALLER Installer users** please wait!, we are still working on a smooth upgrade. 
 
@@ -36,10 +36,10 @@ Go to GitHub to download the latest versions of VPX (or whatever version you wan
 
 - <https://github.com/vpinball/vpinball/releases>
 - At the time of writing this document, it’s recommended that you also upgrade to a newer beta 
-  - <https://github.com/vpinball/vpinball/releases/tag/v10.7.3-395-2bd9ac3>
+  - <https://github.com/vpinball/vpinball/releases/tag/v10.7.4-400-1965b7b>
 - Download the following from the **Assets** section
-  - VPinballX-10.7.3-395-2bd9ac3-Release-win-x64.zip
-  - VPinballX-10.7.3-395-2bd9ac3-Release-win-x86.zip
+  - VPinballX-10.7.4-400-1965b7b-Release-win-x64.zip
+  - VPinballX-10.7.4-400-1965b7b-Release-win-x86.zip
 - Extract files from the x86 download and rename the VPinballX.exe to VPinballX-x86.exe. 
 - Copy and paste all the extracted files over your existing \Visual Pinball folder
 - Extract files from the x64 download and rename the VPinballX.exe to VPinballX-x64.exe. 
@@ -108,9 +108,9 @@ FlexDMD has received quite a lot of fixes and improvements during the last 2 yea
 
 Now let’s update and install B2SServer:
 
-- <https://github.com/vpinball/b2s-backglass/releases/tag/v2.0.0>
+- <https://github.com/vpinball/b2s-backglass/releases/tag/b2s-backglass-1fecede> (v2.0.1 beta)
 - Download the following from the **Assets** section. Note, you do not need the x64 file… **the x86 will work for everything.**
-  - B2SBackglassServer-2.0.0-Release-win-x86.zip
+  - B2SBackglassServer-2.0.1-1fecede-Release-win-x86.zip
 - Create a new folder \Visual Pinball\B2SServer
   * **NOTE: you can put the new folder wherever you want.** This location is just a suggestion.
 
@@ -130,6 +130,8 @@ Now let’s update and install B2SServer:
 - Now you can delete all the following files from your \Visual Pinball\Tables folder (but don’t delete the xml file)
 
   ![B2SFilesToKeep](images/B2SFilesToKeep.png)
+
+**Many of the old tools like B2SDebug and "B2S ScreenRes Editor" does not work with the newer ScreenRes format: use [B2SScreenResIdentifier](B2SScreenResIdentifier) instead**
 
 **Step 6: Install DirectOutput Framework**
 
