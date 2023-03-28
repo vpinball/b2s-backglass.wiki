@@ -131,7 +131,9 @@ Now let’s update and install B2SServer:
 
   ![B2SFilesToKeep](images/B2SFilesToKeep.png)
 
-**Many of the old tools like B2SDebug and "B2S ScreenRes Editor" does not work with the newer ScreenRes format: use [B2SScreenResIdentifier](B2SScreenResIdentifier) instead**
+**Many of the old tools like B2SDebug and "B2S ScreenRes Editor" does not work with the newer ScreenRes format:**
+
+use [B2SScreenResIdentifier](B2SScreenResIdentifier) instead!
 
 **Step 6: Install DirectOutput Framework**
 
