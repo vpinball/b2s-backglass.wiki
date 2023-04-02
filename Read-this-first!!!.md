@@ -45,4 +45,4 @@ This is because Windows will “block” many files that come from other locatio
 
 Download from:
 
-https://www.7-zip.org/
+🌍 https://www.7-zip.org/
