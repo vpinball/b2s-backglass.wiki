@@ -7,3 +7,7 @@ Earlier it was common to install the **B2S Server** in the Tables directory, **a
 **I repeat!!! It is perfectly ok to keep everything in the Tables folder.** This is no new feature nor demanded by the **B2S Server**!
 
 After the files are unpacked into the folder of choice, (on some Systems you need to unblock the files) the COM Component B2SBackglassServer.dll has to be registered. This is done trough calling the [B2SBackglassServerRegisterApp.exe](B2SBackglassServerRegisterApp).
+
+## x64 usage
+
+For B2S Server you do not need any x64 download! B2S Server is compiled as "AnyCPU" which means it works for both and the new version even switches between Plugins and Plugins64 depending on the host VPX running in x86 or x64. See [PlatformTarget](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/output#platformtarget)
