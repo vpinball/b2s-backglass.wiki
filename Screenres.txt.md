@@ -219,4 +219,4 @@ What if you can change ALL your screenres files in one go? Well you can...
 
 ![Notepad++ChangingAllScreenResAtOnce](images/Notepad++ChangingAllScreenResAtOnce.png)
 
-Using [Notepad++](https://notepad-plus-plus.org/downloads/) and again a little <a href="https://en.wikipedia.org/wiki/Regular_expression" target="_blank">regular expressions</a> [magic](https://regex101.com/r/7DChwm/1). It is possible to replace all single "^2$" on a line to "=2" in all *.res files in a folder path.
+Using [🌍Notepad++](https://notepad-plus-plus.org/downloads/) and again a little <a href="https://en.wikipedia.org/wiki/Regular_expression" target="_blank">🌍regular expressions</a> [magic](https://regex101.com/r/7DChwm/1). It is possible to replace all single "^2$" on a line to "=2" in all *.res files in a folder path.
