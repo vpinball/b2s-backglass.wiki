@@ -34,6 +34,6 @@ After VPX triggers the B2SBackglassServer through COM, the B2SBackglassServer.dl
 
 `B2SWindowPunch.exe "^B2S Backglass$|^B2S Backglass Server$|^B2S DMD$" "^Virtual DMD$|^Virtual Alphanumeric Display$|^PUPSCREEN[0-9]+$"`
 
-The two parameters shown above are <a href="https://en.wikipedia.org/wiki/Regular_expression" target="_blank">regular expressions</a> (check <a href="https://regex101.com/r/CnepKJ" target="_blank">regex101.com</a>) and are used here to select the right windows to punch holes in (1st parameter), and the right windows to use as stencil. (2nd parameter)
+The two parameters shown above are <a href="https://en.wikipedia.org/wiki/Regular_expression" target="_blank">🌍regular expressions</a> (check <a href="https://regex101.com/r/CnepKJ" target="_blank">🌍regex101.com</a>) and are used here to select the right windows to punch holes in (1st parameter), and the right windows to use as stencil. (2nd parameter)
 
 B2SInit.cmd also reads a res file called like the table name "[tablename.res](Tablename.res)". If it is found, it will read it and check if the default B2SWindowPunch or cutter (stencil) should be changed. By adding a line saying `B2SWindowPunch=new regular expression` or `cutter=New regular expression`, they will be changed just for this table. If instead a line saying `B2SWindowPunch=off` is added, it will turn off the **B2SWindowPunch** feature completely for this table.
