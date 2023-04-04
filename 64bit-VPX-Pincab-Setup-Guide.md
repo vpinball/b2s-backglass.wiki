@@ -1,5 +1,6 @@
-
-28 March 2023
+ 4 April 2023 Update B2S Server Version
+25 March 2023 Updated versions of VPX, B2S
+22 March 2023 Baller Installer additions from Nailbuster
 
 **PinUP Popper BALLER Installer users** please wait!, we are still working on a smooth upgrade. 
 
@@ -108,7 +109,7 @@ FlexDMD has received quite a lot of fixes and improvements during the last 2 yea
 
 Now let’s update and install B2SServer:
 
-- <https://github.com/vpinball/b2s-backglass/releases/tag/b2s-backglass-1fecede> (v2.0.1 beta)
+- <https://github.com/vpinball/b2s-backglass/releases/tag/v2.0.1> (v2.0.1)
 - Download the following from the **Assets** section. Note, you do not need the x64 file… **the x86 will work for everything.**
   - B2SBackglassServer-2.0.1-1fecede-Release-win-x86.zip
 - Create a new folder \Visual Pinball\B2SServer
