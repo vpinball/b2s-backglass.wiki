@@ -111,9 +111,9 @@ FlexDMD has received quite a lot of fixes and improvements during the last 2 yea
 
 Now let’s update and install B2SServer:
 
-- <https://github.com/vpinball/b2s-backglass/releases/tag/v2.0.1> (v2.0.1)
+- <https://github.com/vpinball/b2s-backglass/releases/tag/v2.0.2> (v2.0.2)
 - Download the following from the **Assets** section. 
-  - B2SServer-2.0.1-Release-win-x86-x64.zip
+  - B2SServer-2.0.2-Release-win-x86-x64.zip
 - Create a new folder \Visual Pinball\B2SServer
   * **NOTE: you can put the new folder wherever you want.** This location is just a suggestion.
 
