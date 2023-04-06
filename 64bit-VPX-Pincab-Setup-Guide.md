@@ -1,4 +1,4 @@
- 4 April 2023 Update B2S Server Version
+ 6 April 2023 Update B2S Server Version
 
 25 March 2023 Updated versions of VPX, B2S
 
