@@ -20,7 +20,7 @@ If you do not want to Punch anything for a certain table, you can amend one line
 #B2SWindowPunch=off 
 ```
 
-**In case you want to deactivate the B2SWindowPunch feature completely**, currently you will have to rename B2SInit.cmd to something else, and it will not be called anymore.
+**In case you want to deactivate the B2SWindowPunch feature completely**, there is a setting available under [Settings->More](Settings#additional-registry-settings).
 
 ### Video
 
