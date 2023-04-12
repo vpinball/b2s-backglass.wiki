@@ -1,4 +1,4 @@
-The background is an additional window for for displaying an image file (jpg, png). Originally meant as a background, but it can be used for other things as well. For this it is necessary to specify size and position and the path to the image file in the respective [Tablename.res](Tablename.res) file and activate the background in the [Settings](Settings).
+The background is an additional window for for displaying an image file (jpg, png). Originally meant as a background, but it can be used for other things as well. For this it is necessary to specify size and position and the path to the image file in the respective [Tablename.res](Tablename.res) file and activate the background in the [Settings](Settings). **(This feature was called "small" earlier)**
 
 You can use your background in combination with your Backglass to "fill" black bars caused by different resolutions of Backglass Screen and Backglass. (5:4 Backglass on 16:9 Screen for Example) or as a single Background Window, if you move the Backglass out of Screen.
 
