@@ -14,7 +14,7 @@
   * [Three Screen examples (we need an example)](Three-Screen-examples)
 * [B2SScreenResIdentifier](B2SScreenResIdentifier)
 * [B2SWindowPunch](B2SWindowPunch)
-* [Backgrounds](Backgrounds)
+* [Backgrounds (small button)](Backgrounds)
 * [B2S-DMD](B2S-DMD)
 * [RightMouseClick Context Menu](RightMouseClick-Context-Menu)
   * [ScreenResTemplates folder](RightMouseClick-Context-Menu#screenrestemplates-folder)
