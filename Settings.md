@@ -17,7 +17,7 @@ In this section it is possible to set which parts should be shown. "Bring forms"
 ### Backglass startmode
 B2S Server can be started only using the (COM Object) B2SBackglassServer.dll or by calling B2SBackglassServerEXE.exe. This should improve performance, and newer developments like Backgrounds (small button) is only available in the exe _(marked in the window using italic)_ over time more features are merged back to the dll. **The "small button" is available under visibility, background**.
 
-**exact** _.directb2s_ **match** means it only searches *.directb2s files named exactly as the vpx file. **This is the new default since 2.0.2!**
+**exact .directb2s match** means (when activate) it only searches *.directb2s files named **exactly** as the vpx file. **This is the new default since 2.0.2!**
 ### Performance & LED tuning
 In these sections it is possible to tweak the CPU usage by skipping frames on animations and switching LED type.
 ### Screenshot
