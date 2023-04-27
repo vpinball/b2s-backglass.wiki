@@ -26,6 +26,10 @@ With version 2.0.0 there is a new feature to edit your tablename.res and/or copy
 
 If it does not work the first time, a reboot may work wonders.
 
+## Things to consider
+
+The new default for **exact .directb2s match** has changed since 2.0.2 to ON. If you suddenly have problem that it doesn't find your backglasses, you can change back the setting or rename the files.
+
 ## 64bit VPX Pincab Setup Guide
 
 [64bit VPX Pincab Setup Guide](64bit-VPX-Pincab-Set)
