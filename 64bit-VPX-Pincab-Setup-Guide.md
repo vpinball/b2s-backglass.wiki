@@ -79,10 +79,10 @@ Note, follow this same process with VPinSPA. However the executable name is Inst
 
 The newest version of Freezy now has better support for 64bit VPinMAME and should be upgraded/installed while going through this process.
 
-- <https://github.com/freezy/dmd-extensions/releases/tag/v2.0.0>
+- <https://github.com/freezy/dmd-extensions/releases>
 - Download the following from the **Assets** section
-  - dmdext-v2.0.0-x64.zip 
-  - dmdext-v2.0.0-x86.zip
+  - dmdext-*-x64.zip 
+  - dmdext-*-x86.zip
 - Follow the instructions here <https://www.nailbuster.com/wikipinup/doku.php?id=upgrade_freezy> 
   - Basically you will want to copy these files from the x86 zip into your VPinMAME folder
     ![FreezyDMDextfiles](images/FreezyDMDextfiles.png)
