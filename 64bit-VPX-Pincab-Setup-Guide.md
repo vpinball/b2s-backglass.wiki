@@ -175,11 +175,8 @@ To get DOF working in the 64bit environment, you will have to download the x64 b
 - Once you have reached this point successfully, it is time to copy over your DOF config files
   - Copy and paste all the files from \DirectOutput-x86\Config into \DirectOutput-x64\Config
   - If you use MX LEDs, you will need to update the paths defined in your GlobalConfig\_B2SServer.xml files, specifically the path defined in the <CabinetConfigFilePattern> tag.
-- Go into \DirectOutput-x86 into and run RegisterDirectOutputComObject.exe. Press OK
+- Go into \DirectOutput-x86 into and run RegisterDirectOutputComObject.exe (as Admin). Press OK
 - Check that DOF works within 64bit and 32bit
-
-
-
 
 
 **Step 7: PinUp Popper Game Management**
