@@ -1,4 +1,4 @@
-**B2SWindowPunch** is a small command line program which is able to cut holes in application windows using other overlapping (smaller) windows as stencil.
+**B2SWindowPunch** is a small command line program which is able to cut holes in application windows using other overlapping (smaller) windows as stencil. You can activate B2SWindowPunch in the [settings](https://github.com/vpinball/b2s-backglass/wiki/Settings#buttons)
 
 **You do not need to change or edit parameters for B2SWindowsPunch.** The default is already working fine for **Visual Pinball**, **B2S Server** together with **PinUp Player** incl. Freezy´s DMD/alphanumeric display. It will work as is.
 
