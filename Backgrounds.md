@@ -51,6 +51,7 @@ This way you can use a image instead of a Backglass if you have no fitting Backg
 # path to the background image (C:\path\Frame)
 c:\vPinball\B2SServer\backgrounds\Grill{manufactor}.png
 ```
+</details>
 
 From release 2.0.3 it is possible to enter a path with placeholders for "keys" in the table name.
 These keys are extracted using regular expressions:
