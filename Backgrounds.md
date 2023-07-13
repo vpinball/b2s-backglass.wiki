@@ -14,3 +14,18 @@ After loading your table with your dummy backglass, configure, move and/or resiz
 If you are happy with your Background Settings, move your dummy Backglass out of your screen:
 Example: Screen is 1920x1080 - set Backglass X Position to 1921 or y Position to 1081
 This way you can use a image instead of a Backglass if you have no fitting Backglass for your table.
+
+From release 2.0.3 it is possible to enter a path with placeholders for "keys" in the table name.
+These keys are extracted using regular expressions:
+
+from a table name e.g. "Blood Machines (VPW 2022) V1.21" 
+it extracts as "{name} ({manufactor} {year}) {extra}" 
+to {name}="Blood Machines" {manufactor}="VPW" {year}="2022" {extra}="V1.21". 
+
+Additionally two hard coded placeholders are used: {tablename}="Blood Machines (VPW 2022) V1.21" and {gamename}="the rom name"
+
+So if the background picture path is entered like "c:\vPinball\B2SServer\backgrounds\Grill{manufactor}.png" in the res file, it will be replaced with "c:\vPinball\B2SServer\backgrounds\GrillVPW.png" when the server tries to find the background.
+
+If no keys can be extracted from the table name, all combinations {name}, {year}... are replaced with an empty string and would become "c:\vPinball\B2SServer\backgrounds\Grill.png" in this example.
+
+Using this feature, one .res file can be used for many tables, but have minor differences in the layout of the pictures.
