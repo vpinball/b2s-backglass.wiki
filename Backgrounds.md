@@ -15,6 +15,8 @@ If you are happy with your Background Settings, move your dummy Backglass out of
 Example: Screen is 1920x1080 - set Backglass X Position to 1921 or y Position to 1081
 This way you can use a image instead of a Backglass if you have no fitting Backglass for your table.
 
+### Template placeholders in the background filename
+
 From release 2.0.3 it is possible to enter a path with placeholders for "keys" in the table name.
 These keys are extracted using regular expressions:
 
