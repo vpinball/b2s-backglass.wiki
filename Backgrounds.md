@@ -17,6 +17,41 @@ This way you can use a image instead of a Backglass if you have no fitting Backg
 
 ### Template placeholders in the background filename
 
+<details>
+  <summary>Res file with a backgound filename containing template keys</summary>
+
+```Python
+# V2.0.0-c311a21
+# File is saved with B2S_ScreenResIdentifier release 2.0.0 adding the first line means it will not flip the Backglass & Background size and position
+# Playfield Screen resolution width/height
+1920
+1080
+# width/height of the Backglass
+1280
+655
+# Define Backglass using the screen index (=x) -> **It is always the second screen from left**
+=2
+# Backglass x/y position relative to the upper left corner Of the screen selected
+0
+0
+# width/height Of the B2S (or Full) DMD area In pixels
+676
+320
+# X/Y position Of the DMD area relative To the upper left corner of the backglass screen
+303
+681
+# Y-flip, flips the LED display upside down
+0
+# X/Y position of the background
+0
+655
+# width/height of the background
+1280
+369
+# path to the background image (C:\path\Frame)
+c:\vPinball\B2SServer\backgrounds\Grill{manufactor}.png
+```
+
 From release 2.0.3 it is possible to enter a path with placeholders for "keys" in the table name.
 These keys are extracted using regular expressions:
 
