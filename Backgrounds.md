@@ -62,7 +62,19 @@ to {name}="Blood Machines" {manufactor}="VPW" {year}="2022" {extra}="V1.21".
 
 Additionally two hard coded placeholders are used: {tablename}="Blood Machines (VPW 2022) V1.21" and {gamename}="the rom name"
 
-So if the background picture path is entered like "c:\vPinball\B2SServer\backgrounds\Grill{manufactor}.png" in the res file, it will be replaced with "c:\vPinball\B2SServer\backgrounds\GrillVPW.png" when the server tries to find the background.
+So if the background picture path is entered like "c:\vPinball\B2SServer\backgrounds\SpikeGrill{manufactor}.png" in the res file, it will be replaced with "c:\vPinball\B2SServer\backgrounds\SpikeGrillVPW.png" when the server tries to find the background.
+
+If the template filename is setup smart, you can make it try these one by one, until one is found: (in this order)
+
+C:\vPinball\B2SServer\Backgrounds\SpikeGrillBlood Machines (VPW 2022) V1.21.png  or
+C:\vPinball\B2SServer\Backgrounds\SpikeGrillBlood Machines.png  or
+C:\vPinball\B2SServer\Backgrounds\SpikeGrillVPW.png  or
+C:\vPinball\B2SServer\Backgrounds\SpikeGrill2022.png  and so on.
+C:\vPinball\B2SServer\Backgrounds\SpikeGrill.png
+
+First found, first taken!
+
+BUT it will NOT do all permutations combining more than one placeholder!
 
 If no keys can be extracted from the table name, all combinations {name}, {year}... are replaced with an empty string and would become "c:\vPinball\B2SServer\backgrounds\Grill.png" in this example.
 
