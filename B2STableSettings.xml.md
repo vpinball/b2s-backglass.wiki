@@ -39,5 +39,5 @@ This example file has the Blood Machines table settings saved to it.
     <StartAsEXE>1</StartAsEXE>
     <FormToFront>1</FormToFront>
     <Animations />
-  </blood>
+  </bloodmach>
 ```
