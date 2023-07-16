@@ -13,7 +13,7 @@ Some backglasses has double modes called "Authentic" and "Fantasy". Authentic tr
 <img align="right" src="images/B2SBackglassServerSettingsHoverOver.gif"/>
 
 ### Visibility
-In this section you can specify which parts should be shown. "Standard" means that the default set in the header of the [B2STableSettings.xml](B2STableSettings.xml) is used, as opposed to setting "Visible" or "Hidden" specifically for this one table. "Bring forms" & "Form No Focus" deals with how the windows are opened and how they interact (or not) with the mouse. These settings have become less important since V2.0.0 by using [B2SWindowPunch](B2SWindowPunch)
+In this section you can specify which parts should be shown. "Standard" means that the default set in the header of the [B2STableSettings.xml](B2STableSettings.xml) is used, as opposed to setting "Visible" or "Hidden" specifically for this one table. "Bring forms" & "Form No Focus" deals with how the windows are opened and how they interact (or not) with the mouse. These settings have become less important since V2.0.0 by using [B2SWindowPunch](B2SWindowPunch).
 Standard for the Grill means if both the X and Y positions of the DMD is zero it will hide.
 ### Backglass startmode
 B2S Server can be started only using the (COM Object) B2SBackglassServer.dll or by calling B2SBackglassServerEXE.exe. This should improve performance, and newer developments like Backgrounds (small button) is only available in the exe _(marked in the window using italic)_ over time more features are merged back to the dll. **The "small button" is available under visibility, background**.
