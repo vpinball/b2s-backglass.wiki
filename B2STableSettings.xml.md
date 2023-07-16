@@ -1,5 +1,9 @@
 In this file all the B2S Server settings are stored per table.
 
+The settings StartBackground, FormToFront, FormToBack, FormNoFocus can **manually be added** to the header setting, to become the new default.
+
+This example file has the Blood Machines table settings saved to it.
+
 ``` xml
 <B2STableSettings>
   <HyperpinXMLFile>Unknown</HyperpinXMLFile>
