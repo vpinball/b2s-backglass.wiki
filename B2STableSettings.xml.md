@@ -1,6 +1,6 @@
 In this file all the B2S Server settings are stored per table.
 
-```xml
+``` xml
 <B2STableSettings>
   <HyperpinXMLFile>Unknown</HyperpinXMLFile>
   <ArePluginsOn>1</ArePluginsOn>
