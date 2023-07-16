@@ -1,8 +1,5 @@
 In this file all the B2S Server settings are stored per table.
 
-<details>
-  <summary>B2STableSettings.xml</summary>
-
 ``` XML
 <B2STableSettings>
   <HyperpinXMLFile>Unknown</HyperpinXMLFile>
@@ -39,5 +36,3 @@ In this file all the B2S Server settings are stored per table.
     <Animations />
   </blood>
 ```
-
-</details>
