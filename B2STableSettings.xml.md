@@ -21,7 +21,7 @@ In this file all the B2S Server settings are stored per table.
   <FormToFront>1</FormToFront>
   <FormToBack>0</FormToBack>
   <FormNoFocus>0</FormNoFocus>
-  <blood>
+  <bloodmach>
     <HideGrill>2</HideGrill>
     <HideB2SDMD>0</HideB2SDMD>
     <HideDMD>0</HideDMD>
