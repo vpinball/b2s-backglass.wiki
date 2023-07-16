@@ -1,5 +1,6 @@
 The B2S Server is a Windows COM Server application.
 
+```vb
 Sub Table1_Init
     vpmInit Me
     With Controller
@@ -19,3 +20,4 @@ Sub Table1_Init
         If Err Then MsgBox Err.Description
     End With
     On Error Goto 0
+```
