@@ -17,10 +17,10 @@ In this file all the B2S Server settings are stored per table.
   <ScreenshotPath>
   </ScreenshotPath>
   <ScreenshotFileType>0</ScreenshotFileType>
-  <StartBackground>1</StartBackground>
-  <FormToFront>1</FormToFront>
-  <FormToBack>0</FormToBack>
-  <FormNoFocus>0</FormNoFocus>
+**  <StartBackground>1</StartBackground>**
+  **<FormToFront>1</FormToFront>**
+  **<FormToBack>0</FormToBack>**
+  **<FormNoFocus>0</FormNoFocus>**
   <blood>
     <HideGrill>2</HideGrill>
     <HideB2SDMD>0</HideB2SDMD>
