@@ -1,11 +1,10 @@
+30 July 2023 to include new FlexDMD download link
+
  6 April 2023 Update B2S Server Version
 
 25 March 2023 Updated versions of VPX, B2S
 
 22 March 2023 Baller Installer additions from Nailbuster
-
-30 July 2023 to include new FlexDMD download link
-
 
 **PinUP Popper BALLER Installer users** please wait!, we are still working on a smooth upgrade. 
 
