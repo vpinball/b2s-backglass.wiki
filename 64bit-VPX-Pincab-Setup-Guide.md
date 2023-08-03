@@ -4,6 +4,9 @@
 
 22 March 2023 Baller Installer additions from Nailbuster
 
+30 July 2023 to include new FlexDMD download link
+
+
 **PinUP Popper BALLER Installer users** please wait!, we are still working on a smooth upgrade. 
 
 As Nailbuster states, you brave souls who wants to try it out anyway:
@@ -98,7 +101,7 @@ If you have not already installed FlexDMD, it is not necessary, but it is recomm
 
 FlexDMD has received quite a lot of fixes and improvements during the last 2 years. Use FlexDMD 1.9 for a clean x64 setup. The beta is available here:
 
-- <https://github.com/vbousquet/flexdmd/actions/runs/4332019741>
+- <https://github.com/vbousquet/flexdmd/actions/runs/5707435753> updated 30.07.2023
 - Download FlexDMD under the **Artifacts** section. You will need a free GitHub account to do this.
 - Extract all the files into the  \Visual Pinball\VPinMAME folder. Overwrite any existing files.
 - Be careful to consider the changes made to FlexDMD.log.config in the last step of installing Freezy 2.0 above. Redo that step if needed.
