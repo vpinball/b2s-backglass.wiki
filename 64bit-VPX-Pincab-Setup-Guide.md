@@ -6,7 +6,7 @@
 
 22 March 2023 Baller Installer additions from Nailbuster
 
-**PinUP Popper BALLER Installer users** please wait!, we are still working on a smooth upgrade. 
+**PinUP Popper BALLER Installer users** there is now a an [update_baller_may_2023](https://www.nailbuster.com/wikipinup/doku.php?id=update_baller_may_2023) available.  
 
 As Nailbuster states, you brave souls who wants to try it out anyway:
 As a first iteration this guide is updated to make a smoother upgrade: All marked 🪩**Installer** below
