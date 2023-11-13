@@ -6,7 +6,7 @@
 
 22 March 2023 Baller Installer additions from Nailbuster
 
-**PinUP Popper BALLER Installer users** there is now a an [update_baller_may_2023](https://www.nailbuster.com/wikipinup/doku.php?id=update_baller_may_2023) and a [1.5 BETA](https://www.nailbuster.com/wikipinup/doku.php?id=pinup_upgrade_v15) available.
+**PinUP Popper BALLER Installer users** there is now a an [update_baller_may_2023](https://www.nailbuster.com/wikipinup/doku.php?id=update_baller_may_2023) and a [1.5 BETA upgrade](https://www.nailbuster.com/wikipinup/doku.php?id=pinup_upgrade_v15) or [1.5 BETA installer](https://www.nailbuster.com/wikipinup/doku.php?id=ballerinsallv2311) available.
 
 As Nailbuster states, you brave souls who wants to try it out manually:
 As a first iteration this guide is updated to make a smoother upgrade: All marked 🪩**Installer** below
