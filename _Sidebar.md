@@ -16,6 +16,7 @@
 * [B2SWindowPunch](B2SWindowPunch)
 * [Backgrounds (small button)](Backgrounds)
 * [B2S-DMD](B2S-DMD)
+* [Tips & Tricks](Tips-n-Tricks)
 * [RightMouseClick Context Menu](RightMouseClick-Context-Menu)
   * [ScreenResTemplates folder](RightMouseClick-Context-Menu#screenrestemplates-folder)
 * [DeRegister dll](DeRegister-dll)
