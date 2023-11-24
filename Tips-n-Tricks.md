@@ -4,7 +4,8 @@ If you want to find out which backglass files has a grill defined inside:
 
 with the use of powershell:
 
-`@echo off
+`
+@echo off
 powershell.exe -noprofile -command "&Get-ChildItem -Filter *.directb2s -Recurse |Select-String -Pattern '^  <GrillHeight Value=\"[0-9]{3}\"'
 pause
 `
