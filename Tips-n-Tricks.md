@@ -10,3 +10,9 @@ with the use of powershell:
 powershell.exe -noprofile -command "&Get-ChildItem -Filter *.directb2s -Recurse |Select-String -Pattern '^  <GrillHeight Value=\"[0-9]{3}\"'
 pause
 ```
+
+Delete all empty PUPVideos folders
+
+``` CMD
+powershell -command "dir -Directory  C:\vPinball\PinUPSystem\PUPVideos | where {($_ | dir).Count -eq 0} | rmdir"
+```
