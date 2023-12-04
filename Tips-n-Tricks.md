@@ -16,3 +16,11 @@ Delete all empty PUPVideos folders
 ``` CMD
 powershell -command "dir -Directory  C:\vPinball\PinUPSystem\PUPVideos | where {($_ | dir).Count -eq 0} | rmdir"
 ```
+
+Set volume for different apps using [app_audio_config from nirsoft](https://www.nirsoft.net/utils/app_audio_config.html)
+``` CMD
+AppAudioConfig.exe /SetVolume 100 "VPinball995.exe"
+AppAudioConfig.exe /SetVolume 100 "VPinballX.exe"
+AppAudioConfig.exe /SetVolume 100
+```
+
