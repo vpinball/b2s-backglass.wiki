@@ -12,7 +12,7 @@ The **B2S Server** system files are used to run .directB2S backglasses for the o
 
 ### B2S Backglass Designer
 
-![B2SBackglassDesignerIcon](images/B2SBackglassDesignerIcon.png) The **B2S Backglass Designer** is also available as a separate download here. It allows you to edit and create directB2S backglasses using a "WYSIWYG" editor. Documentation is included in the zip file as htmlhelp, but can also be viewed [online here](https://htmlpreview.github.io/?https://raw.githubusercontent.com/vpinball/b2s-backglass/master/b2sbackglassdesigner/b2sbackglassdesigner/htmlhelp/Introduction.htm).
+![B2SBackglassDesignerIcon](images/B2SBackglassDesignerIcon.png) The **B2S Backglass Designer** is also available as a separate download [here](https://github.com/vpinball/b2s-designer/releases). It allows you to edit and create directB2S backglasses using a "WYSIWYG" editor. Documentation is included in the zip file as htmlhelp, but can also be viewed [online here](https://htmlpreview.github.io/?https://raw.githubusercontent.com/vpinball/b2s-designer/master/b2sbackglassdesigner/b2sbackglassdesigner/htmlhelp/Introduction.htm).
 
 
 **This wiki was started in collaboration between**.
