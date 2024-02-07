@@ -6,3 +6,6 @@ Example image: B2S-DMD with [Freezy DMD extensions](https://github.com/freezy/dm
 If the DMD doesn't fit perfectly, it is easy to just move it and save the position for just this table:
 
 <img src="images/SavingDMDposition.png" width="50%" />
+
+
+[How to move built-in DMD out of the Screen](https://www.youtube.com/watch?v=fjZKspneDzk "B2S Server 2.0: Backglasses, PupPacks and Holes")
