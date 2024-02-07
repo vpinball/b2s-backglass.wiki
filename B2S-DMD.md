@@ -7,5 +7,5 @@ If the DMD doesn't fit perfectly, it is easy to just move it and save the positi
 
 <img src="images/SavingDMDposition.png" width="50%" />
 
+[![How to move built-in DMD out of the Screen](https://img.youtube.com/vi/fjZKspneDzk/0.jpg)](https://www.youtube.com/watch?v=fjZKspneDzk "How to move built-in DMD out of the Screen")
 
-[How to move built-in DMD out of the Screen](https://www.youtube.com/watch?v=fjZKspneDzk "B2S Server 2.0: Backglasses, PupPacks and Holes")
