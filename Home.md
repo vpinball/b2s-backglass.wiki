@@ -5,6 +5,7 @@
 Welcome to the B2S (Backglass 2nd Screen) Server & Designer WIKI.
 
 The **B2S Server** system files are used to run .directB2S backglasses for the open source pinball table editor and simulator called [Visual Pinball](https://github.com/vpinball/vpinball). The **B2S Server** is a small piece of the puzzle in the virtual pinball universe.
+What Stefan Wuehr ('Herweh') started in 2012 with B2S toolset continues here.
 
 ### B2S Server
 
