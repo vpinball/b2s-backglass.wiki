@@ -14,6 +14,7 @@
   * [Three Screen examples (we need an example)](Three-Screen-examples)
 * [B2SScreenResIdentifier](B2SScreenResIdentifier)
 * [B2SWindowPunch](B2SWindowPunch)
+* [B2SRandom](B2SRandom)
 * [Backgrounds (small button)](Backgrounds)
 * [B2S-DMD](B2S-DMD)
 * [Tips & Tricks](Tips-n-Tricks)
