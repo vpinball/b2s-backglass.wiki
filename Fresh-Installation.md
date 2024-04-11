@@ -11,3 +11,7 @@ After the files are unpacked into the folder of choice, (on some Systems you nee
 ## x64 usage
 
 For B2S Server you do not need any x64 download! B2S Server is compiled as "AnyCPU" which means it works for both. The new version even switches between Plugins/64 depending on the host VPX running in x86 or x64. See [🌍PlatformTarget](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/output#platformtarget)
+
+## C++ Redistributable Prerequisites
+
+Please make sure you install all [Microsoft Visual C++ Redistributable's](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) to make sure that the full toolset is working as expected.
