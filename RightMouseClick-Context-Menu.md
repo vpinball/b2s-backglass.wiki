@@ -15,6 +15,8 @@ When the [B2SBackglassServerRegisterApp](B2SBackglassServerRegisterApp) is run, 
 
 ![ContextMenu-CopyScreenresTemplate-vpx](images/ContextMenu-CopyScreenresTemplate-vpx.png)
 
+**Since 2.1.1 this context menu is added to the directb2s backglass file rather than to the vpx file!**
+
 When one of these are selected, the Screenres file template is copied to tablename.res
 
 If you add or remove templates in the folder you need to rerun the [B2SBackglassServerRegisterApp](B2SBackglassServerRegisterApp) to update the menu.
