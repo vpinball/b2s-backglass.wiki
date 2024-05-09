@@ -36,6 +36,7 @@ All screens should be lined up horizontally left to right on y=0. This can be ch
 Also make sure all screens has the scaling **set to 100%**
 
 If the order of the screens changes, screenres.txt and every tablename.res must be readjusted. Therefore, avoid changing the order of your screens.
+B2S Server can be configured to ignore the name of the screens. Check [backglass-display-devicename](Screenres.txt#backglass-display-devicename) (=2 means second screen from left)
 
 ## Unblocking files
 
