@@ -9,7 +9,7 @@
 **PinUP Popper BALLER Installer users** check the update page [update_baller](https://www.nailbuster.com/wikipinup/doku.php?id=release_notes).
 
 As Nailbuster states, you brave souls who wants to try it out manually:
-As a first iteration this guide is updated to make a smoother upgrade: All marked 🪩**Installer** below
+As a first iteration this guide is updated to make a smoother upgrade: All marked 🪩**Baller Installer** below
 
 ### Video
 
