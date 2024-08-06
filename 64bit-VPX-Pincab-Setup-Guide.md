@@ -41,10 +41,9 @@ Go to GitHub to download the latest versions of VPX (or whatever version you wan
 
 - <https://github.com/vpinball/vpinball/releases>
 - At the time of writing this document, it’s recommended that you also upgrade to a newer beta 
-  - <https://github.com/vpinball/vpinball/releases/tag/v10.7.4-400-1965b7b>
 - Download the following from the **Assets** section
-  - VPinballX-10.7.4-400-1965b7b-Release-win-x64.zip
-  - VPinballX-10.7.4-400-1965b7b-Release-win-x86.zip
+  - VPinballX-10.8*-Release-win-x64.zip
+  - VPinballX-10.8*-Release-win-x86.zip
 - Extract files from the x86 download and rename the VPinballX.exe to VPinballX-x86.exe. 
 - Copy and paste all the extracted files over your existing \Visual Pinball folder
 - Extract files from the x64 download and rename the VPinballX.exe to VPinballX-x64.exe. 
@@ -58,12 +57,12 @@ Go to GitHub to download the latest versions of VPinMAME
 
 - <https://github.com/vpinball/pinmame/releases>
 - At the time of writing this document, it’s recommended that you also upgrade to a newer beta which fixes a major bug with running Capcom tables in 64bit.
-  - <https://github.com/vpinball/pinmame/releases/tag/v3.6-369-102e419>
 - Download the following from the **Assets** section
-  - VPinMAME-sc-3.6-369-102e419-win-x64.zip
-  - VPinMAME-sc-3.6-369-102e419-win-x86.zip
+  - VPinMAME-sc-3.6-*-win-x64.zip
+  - VPinMAME-sc-3.6-*-win-x86.zip
 - From the x86 download, copy and paste VPinMAME.dll, Bass.dll, and Setup.exe into the  \Visual Pinball\VPinMAME folder. Overwrite existing files
 - From the x64 download, copy and paste VPinMAME64.dll, Bass64.dll, and Setup64.exe into the  \Visual Pinball\VPinMAME folder. Overwrite existing files
+**Do NOT overwrite _DmdDevice.ini_**
 
 Now we must set up VPinMAME
 
@@ -73,9 +72,6 @@ Now we must set up VPinMAME
 - Now Run Setup64.exe
   - Click the **Install** button. Say OK
   - Click **Quit**
-
-Note, follow this same process with VPinSPA. However the executable name is InstallVPinSPA.exe. Also note that VPinSPA currently only works with 32bit VPX.
-
 
 **Step 3: Upgrade/Install Freezy 2.0**
 
@@ -98,10 +94,8 @@ If you have not already installed FlexDMD, it is not necessary, but it is recomm
 
 - <https://github.com/vbousquet/flexdmd>
 
-FlexDMD has received quite a lot of fixes and improvements during the last 2 years. Use FlexDMD 1.9 for a clean x64 setup. The beta is available here:
+FlexDMD has received quite a lot of fixes and improvements during the last 2 years. Use FlexDMD >= 1.9 for a clean x64 setup.
 
-- <https://github.com/vbousquet/flexdmd/actions/runs/5707435753> updated 30.07.2023
-- Download FlexDMD under the **Artifacts** section. You will need a free GitHub account to do this.
 - Extract all the files into the  \Visual Pinball\VPinMAME folder. Overwrite any existing files.
 - Be careful to consider the changes made to FlexDMD.log.config in the last step of installing Freezy 2.0 above. Redo that step if needed.
 - Go to the  \Visual Pinball\VPinMAME folder and run FlexDMDUI.exe 
@@ -119,7 +113,7 @@ Now let’s update and install B2SServer:
 - Create a new folder \Visual Pinball\B2SServer
   * **NOTE: you can put the new folder wherever you want.** This location is just a suggestion.
 
-     For 🪩**Installer Please keep the B2S files in the Tables folder**
+     For 🪩**Baller Installer Please keep the B2S files in the Tables folder**
 
 - Extract the files into this new folder
 - Go into the new folder and run [B2SBackglassServerRegisterApp.exe](B2SBackglassServerRegisterApp)
@@ -142,7 +136,7 @@ use [B2SScreenResIdentifier](B2SScreenResIdentifier) instead!
 
 **Step 6: Install DirectOutput Framework**
 
-🪩**Installer** Please keep the Folder name **DirectOutput** for the x86 files
+🪩**Baller Installer** Please keep the Folder name **DirectOutput** for the x86 files
 
 Before setting up DOF to work in the 64bit environment, it should be working properly in the 32bit (x86) environment. All the required info is located here:
 
