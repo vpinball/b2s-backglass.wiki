@@ -32,4 +32,4 @@ The new default for **exact .directb2s match** has changed since 2.0.2 to ON. If
 
 ## 64bit VPX Pincab Setup Guide
 
-[64bit VPX Pincab Setup Guide](64bit-VPX-Pincab-Set)
+[64bit VPX Pincab Setup Guide](https://github.com/vpinball/b2s-backglass/wiki/64bit-VPX-Pincab-Setup-Guide)
