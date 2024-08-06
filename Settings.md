@@ -55,6 +55,8 @@ And in case you need a local version, you can put one manually next to your tabl
 
 If you set the registry key `HKCU\Software\B2S\B2SScreenResFileNameOverride` to a filename different from ScreenRes.txt, this is the name used for the global ScreenRes file in **B2S Server** as in [B2SScreenResIdentifier](B2SScreenResIdentifier)
 
+**This can be set in Settings->More... see picture above.**
+
 ### B2SWindowPunchActive (V2.0.1)
 
 This registry key `HKCU\Software\B2S\B2SWindowPunchActive` controls if the [B2SInit.cmd (B2SWindowPunch)](B2SWindowPunch) is called at all. 
