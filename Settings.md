@@ -51,6 +51,8 @@ it will first check the folder of the table file and then the folder where the B
 This way you only need ONE B2STableSettings.xml next to the B2S Server. 
 And in case you need a local version, you can put one manually next to your table file as well.
 
+**This can be set in Settings->More... see picture above.**
+
 ### B2SScreenResFileNameOverride
 
 If you set the registry key `HKCU\Software\B2S\B2SScreenResFileNameOverride` to a filename different from ScreenRes.txt, this is the name used for the global ScreenRes file in **B2S Server** as in [B2SScreenResIdentifier](B2SScreenResIdentifier)
