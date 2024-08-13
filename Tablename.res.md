@@ -43,7 +43,7 @@ If the DMD doesn't fit perfectly, it is easy to just move it and save the positi
 
 <img src="images/SavingDMDposition.png" width="50%" />
 
-5. In the case it is a PuP Pack Table, you can copy the PinUpPlayer.ini, from earlier setup tables from the PUPVideos folder, which makes the it fill the full DMD
+5. In the case it is a PuP Pack Table, you can copy the PinUpPlayer.ini, from earlier setup tables from the PUPVideos folder, which makes it fill the full DMD
 
 <img src="images/BloodMachinesBackglassWithFullPuPDMD.png" width="50%" />
 
