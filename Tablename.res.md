@@ -30,7 +30,7 @@ Backglass: [Blood Machines (VPW 2022) b2s with full dmd](https://vpuniverse.com/
 This workflow example is from the [Dual screen examples](Dual-Screen-examples) above, but can be applied to all three setups.
 
 1. You receive a new pinball table
-2. Right click the tablename.vpx
+2. Right click the tablename.vpx (from v2.1.2 you have to right click the .directb2s file instead)
 3. Select B2S Server copy Screenres template -> a template from the list
 
 ![Workflow animation](images/WorkflowAnimation.gif)
