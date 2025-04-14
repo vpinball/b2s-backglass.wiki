@@ -24,6 +24,12 @@ AppAudioConfig.exe /SetVolume 100 "VPinballX.exe"
 AppAudioConfig.exe /SetVolume 100
 ```
 
+Start VPX selecting the first activate screen as playfield:
+
+``` CMD
+VPX...  -primary
+```
+
 pinvol:
 
 It is possible to use a Custom Program feature to join many forms into one
