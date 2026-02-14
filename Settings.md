@@ -63,4 +63,4 @@ This registry key `HKCU\Software\B2S\B2SWindowPunchActive` controls if the [B2SI
 
 ### B2SDebugLog
 
-This registry key `HKCU\Software\B2S\B2SDebugLog` activates a log file in the program folder. 
+This registry key `HKCU\Software\B2S\B2SDebugLog` activates a log file B2SDebugLog.txt in the logpath folder. (See picture above)
