@@ -60,3 +60,7 @@ If you set the registry key `HKCU\Software\B2S\B2SScreenResFileNameOverride` to 
 ### B2SWindowPunchActive (V2.0.1)
 
 This registry key `HKCU\Software\B2S\B2SWindowPunchActive` controls if the [B2SInit.cmd (B2SWindowPunch)](B2SWindowPunch) is called at all. 
+
+### B2SDebugLog
+
+This registry key `HKCU\Software\B2S\B2SDebugLog` activates a log file in the program folder. 
